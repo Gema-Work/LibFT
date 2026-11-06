@@ -1,6 +1,7 @@
 #include <assert.h>
 #include <ctype.h>
 #include <stdio.h>
+#include <string.h>
 #include "libft.h"
 
 #define SAME(f1, f2, ...) assert(f1(__VA_ARGS__) == !!f2(__VA_ARGS__));
@@ -38,7 +39,19 @@ int main(void)
     SAME(ft_isprint, isprint, 'R');
     SAME(ft_isprint, isprint, ' ');
 
-    SAME(ft_strchr, strchr, "ltgowekfrjgb", 'o');
+    const char *str = "ltgowekfrjgb";
+    assert(ft_strchr(str, 'o') == strchr(str, 'o'));
+    assert(ft_strchr(str, 'z') == NULL);
+    assert(ft_strchr(str, '\0') == strchr(str, '\0'));
+    assert(ft_strchr(str, 'o' + 256) == strchr(str, 'o' + 256));
+
+    assert(ft_strlen("") == 0);
+    assert(ft_strlen("hello") == strlen("hello"));
+
+    assert(ft_toupper('a') == toupper('a'));
+    assert(ft_toupper('A') == toupper('A'));
+    assert(ft_tolower('Z') == tolower('Z'));
+    assert(ft_tolower('1') == tolower('1'));
 
     printf("Success.\n");
     return (0);
