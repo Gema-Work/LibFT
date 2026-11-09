@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   main.c                                             :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: jbillonn <jbillonn@learner.42.tech>        +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/06 09:52:26 by jbillonn          #+#    #+#             */
+/*   Updated: 2026/11/06 09:52:28 by jbillonn         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include <assert.h>
 #include <ctype.h>
 #include <stdio.h>
@@ -52,6 +64,15 @@ int main(void)
     assert(ft_toupper('A') == toupper('A'));
     assert(ft_tolower('Z') == tolower('Z'));
     assert(ft_tolower('1') == tolower('1'));
+
+    const char *str2 = "ltgowekfrojgb";
+    assert(ft_strrchr(str2, 'o') == strrchr(str2, 'o'));
+    assert(ft_strrchr(str2, 'z') == NULL);
+    assert(ft_strrchr(str2, '\0') == strrchr(str2, '\0'));
+    assert(ft_strrchr(str2, 'o' + 256) == strrchr(str2, 'o' + 256));
+
+    assert(ft_strncmp("test", "test", 4) == 0);
+    assert(ft_strncmp("ABA", "BBA", 3) == strncmp("ABA", "BBA", 3));
 
     printf("Success.\n");
     return (0);
