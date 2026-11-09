@@ -17,8 +17,8 @@
 - [x] `ft_tolower`
 - [x] `ft_strchr`
 - [x] `ft_strrchr`
-- [ ] `ft_strncmp`: compare en `unsigned char`
-- [ ] `ft_memset`
+- [x] `ft_strncmp`
+- [x] `ft_memset`
 - [ ] `ft_bzero`: peut appeler `ft_memset`
 - [ ] `ft_memcpy`
 - [ ] `ft_memmove`: doit gérer les zones qui se chevauchent

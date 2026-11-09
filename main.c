@@ -74,6 +74,11 @@ int main(void)
     assert(ft_strncmp("test", "test", 4) == 0);
     assert(ft_strncmp("ABA", "BBA", 3) == strncmp("ABA", "BBA", 3));
 
+    const char buf[32];
+    assert(ft_memset((void *)buf, 'A', 32) == memset((void *)buf, 'A', 32));
+    assert(ft_memset((void *)buf, 'A', 1) == memset((void *)buf, 'A', 1));
+    assert(ft_memset((void *)buf, 0, 16) == memset((void *)buf, 0, 16));
+
     printf("Success.\n");
     return (0);
 }
