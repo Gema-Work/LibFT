@@ -19,9 +19,9 @@
 - [x] `ft_strrchr`
 - [x] `ft_strncmp`
 - [x] `ft_memset`
-- [ ] `ft_bzero`: peut appeler `ft_memset`
-- [ ] `ft_memcpy`
-- [ ] `ft_memmove`: doit gérer les zones qui se chevauchent
+- [x] `ft_bzero`
+- [x] `ft_memcpy`
+- [x] `ft_memmove`
 - [ ] `ft_memchr`
 - [ ] `ft_memcmp`
 - [ ] `ft_strlcpy`: fonction BSD, tester avec `<bsd/string.h>` et `-lbsd`
