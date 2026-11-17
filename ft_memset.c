@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: jbillonn <jbillonn@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/09 13:40:28 by jbillonn          #+#    #+#             */
-/*   Updated: 2026/11/09 13:40:31 by jbillonn         ###   ########.fr       */
+/*   Created: 2026/11/17 14:20:32 by jbillonn          #+#    #+#             */
+/*   Updated: 2026/11/17 14:21:39 by jbillonn         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,8 +16,11 @@ void	*ft_memset(void *s, int c, size_t n)
 {
 	size_t	i;
 
-	i = -1;
-	while (i++, i < n)
-		((unsigned char *)s)[i] = c;
+	i = 0;
+	while (i < n)
+	{
+		((unsigned char *)s)[i] = (unsigned char)c;
+		i++;
+	}
 	return (s);
 }

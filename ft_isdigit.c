@@ -5,12 +5,10 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: jbillonn <jbillonn@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/06 09:51:19 by jbillonn          #+#    #+#             */
-/*   Updated: 2026/11/06 09:51:20 by jbillonn         ###   ########.fr       */
+/*   Created: 2026/11/17 14:15:51 by jbillonn          #+#    #+#             */
+/*   Updated: 2026/11/17 14:16:20 by jbillonn         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "libft.h"
 
 int	ft_isdigit(int c)
 {

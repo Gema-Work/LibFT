@@ -5,12 +5,10 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: jbillonn <jbillonn@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/06 09:50:25 by jbillonn          #+#    #+#             */
-/*   Updated: 2026/11/06 09:50:27 by jbillonn         ###   ########.fr       */
+/*   Created: 2026/11/17 14:15:33 by jbillonn          #+#    #+#             */
+/*   Updated: 2026/11/17 14:15:38 by jbillonn         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "libft.h"
 
 int	ft_isalpha(int c)
 {

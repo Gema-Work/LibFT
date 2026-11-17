@@ -5,12 +5,10 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: jbillonn <jbillonn@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/06 09:50:50 by jbillonn          #+#    #+#             */
-/*   Updated: 2026/11/06 09:50:53 by jbillonn         ###   ########.fr       */
+/*   Created: 2026/11/17 14:17:24 by jbillonn          #+#    #+#             */
+/*   Updated: 2026/11/17 14:17:54 by jbillonn         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "libft.h"
 
 int	ft_isascii(int c)
 {

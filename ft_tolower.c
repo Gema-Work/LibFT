@@ -5,12 +5,10 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: jbillonn <jbillonn@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/06 09:51:55 by jbillonn          #+#    #+#             */
-/*   Updated: 2026/11/06 09:51:56 by jbillonn         ###   ########.fr       */
+/*   Created: 2026/11/17 14:28:02 by jbillonn          #+#    #+#             */
+/*   Updated: 2026/11/17 14:28:14 by jbillonn         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "libft.h"
 
 int	ft_tolower(int c)
 {

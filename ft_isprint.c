@@ -5,12 +5,10 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: jbillonn <jbillonn@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/06 09:51:27 by jbillonn          #+#    #+#             */
-/*   Updated: 2026/11/06 09:51:29 by jbillonn         ###   ########.fr       */
+/*   Created: 2026/11/17 14:18:16 by jbillonn          #+#    #+#             */
+/*   Updated: 2026/11/17 14:18:37 by jbillonn         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "libft.h"
 
 int	ft_isprint(int c)
 {

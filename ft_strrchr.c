@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: jbillonn <jbillonn@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/06 11:50:07 by jbillonn          #+#    #+#             */
-/*   Updated: 2026/11/06 11:50:09 by jbillonn         ###   ########.fr       */
+/*   Created: 2026/11/17 14:30:24 by jbillonn          #+#    #+#             */
+/*   Updated: 2026/11/17 14:32:10 by jbillonn         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ char	*ft_strrchr(const char *s, int c)
 			p = ((char *)s);
 		s++;
 	}
-	if (c == '\0')
+	if ((char)c == '\0')
 		p = ((char *)s);
 	return (p);
 }
