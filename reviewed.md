@@ -5,9 +5,9 @@
 [x][x][x] ft_isascii.c
 [x][x][x] ft_isprint.c
 [x][x][x] ft_strlen.c
-[x][ ][ ] ft_memset.c
-[x][ ][ ] ft_bzero.c
-[x][ ][ ] ft_memcpy.c
+[x][x][x] ft_memset.c
+[x][x][x] ft_bzero.c
+[x][x][x] ft_memcpy.c
 [x][ ][ ] ft_memmove.c
 [x][ ][ ] ft_strlcpy.c
 [x][ ][ ] ft_strlcat.c
