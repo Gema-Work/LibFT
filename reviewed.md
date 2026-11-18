@@ -8,7 +8,7 @@
 [x][x][x] ft_memset.c
 [x][x][x] ft_bzero.c
 [x][x][x] ft_memcpy.c
-[x][ ][ ] ft_memmove.c
+[x][x][x] ft_memmove.c
 [x][ ][ ] ft_strlcpy.c
 [x][ ][ ] ft_strlcat.c
 [x][x][x] ft_toupper.c
