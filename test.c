@@ -1,37 +1,29 @@
 #include <stdio.h>
 #include "libft.h"
 
-void test(size_t n)
+void putmem(void *s, size_t n)
 {
-	size_t (i) = 0;
+	unsigned char *src;
+	size_t i;
+
+	src = (unsigned char *)s;
+	i = 0;
+	printf("Memory content : ");
 	while (i < n)
 	{
-		printf("[%d]", i);
+		printf("[%d]", (unsigned char)src[i]);
 		i++;
 	}
 	printf("\n");
-}
 
-void    *ft_memset(void *s, int c, size_t n)
-{
-        size_t  i;
-
-        i = 0;
-        while (i < n)
-        {
-		printf("The byte of index %d of s is goind to be changed to %c\n", i, (unsigned char)c);
-                //((unsigned char *)s)[i] = (unsigned char)c;
-                i++;
-        }
-        return (s);
 }
 
 int main(void)
 {
-	test(9*sizeof(int));
-	test(9*sizeof(char));
-
-	int tbl[7] = {1,5,8,9,1,4,6};
-	ft_memset((void *)(tbl), 2026, 7*sizeof(int));
+	int tbl[4] = {20, 21, 22, 23};
+	size_t n = 4*sizeof(int);
+	putmem(tbl, n);
+	ft_memset(tbl, 256, n);
+	putmem(tbl, n);
 	return(0);
 }
