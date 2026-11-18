@@ -6,7 +6,7 @@
 /*   By: jbillonn <jbillonn@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/17 14:22:18 by jbillonn          #+#    #+#             */
-/*   Updated: 2026/11/17 14:24:26 by jbillonn         ###   ########.fr       */
+/*   Updated: 2026/11/18 12:01:36 by jbillonn         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	i = 0;
 	while (i < n)
 	{
-		((unsigned char *)dest)[i] = ((const unsigned char *)src)[i];
+		((unsigned char *)dest)[i] = ((unsigned char *)src)[i];
 		i++;
 	}
 	return (dest);
