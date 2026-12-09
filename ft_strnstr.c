@@ -6,7 +6,7 @@
 /*   By: jbillonn <jbillonn@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 16:34:15 by jbillonn          #+#    #+#             */
-/*   Updated: 2026/12/09 16:58:28 by jbillonn         ###   ########.fr       */
+/*   Updated: 2026/12/09 22:11:13 by jbillonn         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	while (i < len && big[i])
 	{
 		j = 0;
-		while ((i + j) < len && big[i + j] == little[j])
+		while (little[j] && (i + j) < len && big[i + j] == little[j])
 			j++;
 		if (!little[j])
 			return ((char *)big + i);

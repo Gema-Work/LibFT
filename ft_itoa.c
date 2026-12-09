@@ -6,7 +6,7 @@
 /*   By: jbillonn <jbillonn@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 18:23:14 by jbillonn          #+#    #+#             */
-/*   Updated: 2026/12/09 18:29:41 by jbillonn         ###   ########.fr       */
+/*   Updated: 2026/12/09 22:35:09 by jbillonn         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,7 +47,9 @@ char	*ft_itoa(int n)
 		str[0] = '-';
 		nb = -nb;
 	}
-	while (len > 0 && str[len - 1] != '-')
+	str[--len] = (nb % 10) + '0';
+	nb /= 10;
+	while (nb > 0)
 	{
 		str[--len] = (nb % 10) + '0';
 		nb /= 10;
