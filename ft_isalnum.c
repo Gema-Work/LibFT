@@ -5,14 +5,15 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: jbillonn <jbillonn@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/17 14:16:43 by jbillonn          #+#    #+#             */
-/*   Updated: 2026/11/17 14:16:45 by jbillonn         ###   ########.fr       */
+/*   Created: 2026/12/09 14:59:20 by jbillonn          #+#    #+#             */
+/*   Updated: 2026/12/09 15:03:50 by jbillonn         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
-
 int	ft_isalnum(int c)
 {
-	return (ft_isalpha(c) || ft_isdigit(c));
+	if ((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z')
+		|| (c >= '0' && c <= '9'))
+		return (1);
+	return (0);
 }

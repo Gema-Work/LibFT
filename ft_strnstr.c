@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: jbillonn <jbillonn@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/17 14:34:58 by jbillonn          #+#    #+#             */
-/*   Updated: 2026/11/17 14:36:12 by jbillonn         ###   ########.fr       */
+/*   Created: 2026/12/09 16:34:15 by jbillonn          #+#    #+#             */
+/*   Updated: 2026/12/09 16:58:28 by jbillonn         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,13 +17,13 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	size_t	i;
 	size_t	j;
 
-	if (!*little)
+	if (!(*little))
 		return ((char *)big);
 	i = 0;
 	while (i < len && big[i])
 	{
 		j = 0;
-		while (i + j < len && big[i + j] && big[i + j] == little[j])
+		while ((i + j) < len && big[i + j] == little[j])
 			j++;
 		if (!little[j])
 			return ((char *)big + i);
