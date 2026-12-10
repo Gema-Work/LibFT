@@ -23,8 +23,7 @@ Use it with `#include "libft.h"` and `cc main.c -L. -lft`.
 
 ## Resources
 
-- `man 3` pages of the libc functions
-- [The C Programming Language](https://en.wikipedia.org/wiki/The_C_Programming_Language), Kernighan & Ritchie
+- `man` pages of the libc functions
 - [C Programming Roadmap](https://roadmap.sh/c)
 
 **AI usage:**
